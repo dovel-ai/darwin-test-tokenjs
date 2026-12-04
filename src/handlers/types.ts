@@ -1,10 +1,5 @@
 export type MessageRole =
-  | 'system'
-  | 'user'
-  | 'assistant'
-  | 'tool'
-  | 'function'
-  | 'developer'
+  'system' | 'user' | 'assistant' | 'tool' | 'function' | 'developer'
 export type MIMEType = 'image/jpeg' | 'image/png' | 'image/gif' | 'image/webp'
 
 export class InputError extends Error {

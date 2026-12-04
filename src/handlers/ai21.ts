@@ -52,7 +52,7 @@ type AI21ChatCompletionResponseStreaming = {
       index: number
       delta: { role?: 'assistant'; content?: string }
       finish_reason: 'stop' | 'length' | null
-    }
+    },
   ]
   usage?: {
     prompt_tokens: number

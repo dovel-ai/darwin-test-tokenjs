@@ -1369,9 +1369,8 @@ const toolPrompt: CompletionParams = {
 
 describe('GeminiHandler', () => {
   vi.mock('@google/generative-ai', async (importOriginal) => {
-    const originalModule = await importOriginal<
-      typeof import('@google/generative-ai')
-    >()
+    const originalModule =
+      await importOriginal<typeof import('@google/generative-ai')>()
     return {
       ...originalModule,
       GoogleGenerativeAI: vi.fn().mockImplementation(() => ({

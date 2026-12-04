@@ -327,8 +327,7 @@ export const convertUsageData = (
 
 export const convertToolConfig = (
   toolChoice:
-    | OpenAI.Chat.Completions.ChatCompletionToolChoiceOption
-    | undefined,
+    OpenAI.Chat.Completions.ChatCompletionToolChoiceOption | undefined,
   tools: OpenAI.Chat.Completions.ChatCompletionTool[] | undefined
 ): ToolConfig => {
   // If tool choise is an object, then it is a required specific function
