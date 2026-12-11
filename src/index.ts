@@ -27,7 +27,7 @@ type TokenJSInterface = {
     P extends Exclude<
       LLMProvider,
       'openrouter' | 'requesty' | 'openai-compatible'
-    >
+    >,
   >(
     provider: P,
     name: string,
@@ -75,7 +75,7 @@ export class TokenJS implements TokenJSInterface {
     P extends Exclude<
       LLMProvider,
       'openrouter' | 'requesty' | 'openai-compatible'
-    >
+    >,
   >(provider: P, name: string): boolean {
     return TokenJS.extendedModelList.some(
       (model) => model.provider === provider && model.name === name
@@ -130,7 +130,7 @@ export class TokenJS implements TokenJSInterface {
     P extends Exclude<
       LLMProvider,
       'openrouter' | 'requesty' | 'openai-compatible'
-    >
+    >,
   >(provider: P, name: string, featureSupport: extendedModelFeatureSupport<P>) {
     // Do nothing if the model already added in the extendedModeList
     if (this.extendedModelExist(provider, name)) {

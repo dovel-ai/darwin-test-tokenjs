@@ -78,8 +78,7 @@ export type CompletionNonStreaming<P extends LLMProvider> =
   }
 
 export type ProviderCompletionParams<P extends LLMProvider> =
-  | CompletionStreaming<P>
-  | CompletionNonStreaming<P>
+  CompletionStreaming<P> | CompletionNonStreaming<P>
 
 export type CompletionParams = {
   [P in LLMProvider]: CompletionStreaming<P> | CompletionNonStreaming<P>
